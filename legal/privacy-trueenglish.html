@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueEnglish 개인정보 처리방침 · TrueEnglish Privacy Policy</title>
+<style>
+  body { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; line-height: 1.75;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+         color: #222; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 2em; }
+  .box { background: #f6f8fa; border: 1px solid #e3e7eb; border-radius: 10px; padding: 14px 18px; }
+  footer { margin-top: 3em; color: #666; font-size: .9rem; }
+  .langbar { position: sticky; top: 0; background: #fff; padding: 10px 0 8px;
+             border-bottom: 1px solid #eee; margin-bottom: 8px; display: flex; gap: 8px; }
+  .langbar button { font: inherit; font-size: .9rem; cursor: pointer; padding: 6px 14px;
+                    border: 1px solid #d5d9de; border-radius: 999px; background: #fff; color: #444; }
+  .langbar button.on { background: #222; color: #fff; border-color: #222; }
+  html[data-lang="ko"] .en { display: none; }
+  html[data-lang="en"] .ko { display: none; }
+</style>
+</head>
+<body>
+
+<div class="langbar">
+  <button type="button" data-set="ko">한국어</button>
+  <button type="button" data-set="en">English</button>
+</div>
+
+<div class="ko">
+<h1>TrueEnglish 개인정보 처리방침</h1>
+<p class="meta">준비 중</p>
+<div class="box">
+  이 페이지는 TrueEnglish 앱의 개인정보 처리방침이 게시될 자리입니다.
+  앱 출시 전에 전체 내용이 게시됩니다.
+</div>
+</div>
+
+<div class="en">
+<h1>TrueEnglish Privacy Policy</h1>
+<p class="meta">In preparation</p>
+<div class="box">
+  This page will hold the privacy policy of the TrueEnglish app.
+  The full text will be published before the app is released.
+</div>
+</div>
+
+<footer>
+  <p>© 2026 Hephaestosian. All rights reserved.</p>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('.langbar button');
+    function set(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+      buttons.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-set') === lang); });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-set')); }); });
+    set((navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en');
+  })();
+</script>
+</body>
+</html>
