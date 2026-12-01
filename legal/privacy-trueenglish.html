@@ -9,8 +9,13 @@
          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
          color: #222; }
   h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
   .meta { color: #666; font-size: .9rem; margin-bottom: 2em; }
   .box { background: #f6f8fa; border: 1px solid #e3e7eb; border-radius: 10px; padding: 14px 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; margin: .6em 0; }
+  th, td { border: 1px solid #e3e7eb; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  .scroll { overflow-x: auto; }
   footer { margin-top: 3em; color: #666; font-size: .9rem; }
   .langbar { position: sticky; top: 0; background: #fff; padding: 10px 0 8px;
              border-bottom: 1px solid #eee; margin-bottom: 8px; display: flex; gap: 8px; }
@@ -30,19 +35,145 @@
 
 <div class="ko">
 <h1>TrueEnglish 개인정보 처리방침</h1>
-<p class="meta">준비 중</p>
+<p class="meta">시행일: 2026년 12월 1일 · 동의 버전: 1</p>
+
+<p>TrueEnglish(이하 "앱")는 이용자가 모국어로 말한 내용을 자연스러운 영어로 바꿔 주는 학습 앱입니다. 앱은 서비스에 꼭 필요한 정보만 처리하며, <strong>음성 녹음은 저장하지 않습니다.</strong></p>
+
+<h2>1. 처리하는 개인정보</h2>
+<div class="scroll"><table>
+  <tr><th>구분</th><th>항목</th><th>언제</th></tr>
+  <tr><td>계정</td><td>로그인 제공자(Apple/Google)가 주는 계정 식별자, 이메일 주소</td><td>로그인할 때</td></tr>
+  <tr><td>프로필</td><td>이름(Apple이 처음 로그인할 때 알려 주는 경우에만), 가입 시각</td><td>가입할 때</td></tr>
+  <tr><td>동의 기록</td><td>동의 종류, 동의 버전, 동의 시각</td><td>동의할 때</td></tr>
+  <tr><td>AI 사용량</td><td>날짜별 AI 호출 횟수</td><td>AI 기능을 쓸 때</td></tr>
+</table></div>
+<p><strong>곧 추가될 항목.</strong> 영어 변환과 표현 복습 기능이 출시되면, 이용자가 말한 내용을 받아쓴 <strong>텍스트</strong>(문장별 원문과 영어 변환 결과)와 거기서 뽑은 표현이 저장됩니다. 이 경우에도 음성은 저장하지 않으며, 출시 전에 이 방침을 고치고 다시 동의를 받습니다.</p>
+
+<h2>2. 처리 목적</h2>
+<ul>
+  <li>로그인과 계정 유지</li>
+  <li>이용자의 텍스트를 영어로 바꾸는 AI 기능 제공</li>
+  <li>이용자별·전체 일일 AI 호출 횟수 제한(비용 관리와 남용 방지)</li>
+  <li>동의 사실의 증명</li>
+</ul>
+
+<h2>3. 음성과 음성 인식</h2>
+<ul>
+  <li>앱은 휴대폰에 내장된 음성 인식 기능(iOS: Apple, Android: Google)으로 말을 받아씁니다. <strong>휴대폰 설정에 따라 이 기능은 인식을 위해 음성을 Apple 또는 Google의 음성 인식 서버로 보낼 수 있습니다.</strong> 이 전송은 각 회사의 개인정보 처리방침을 따릅니다.</li>
+  <li>앱은 음성 녹음 파일을 저장하거나 앱 서버로 보내지 않습니다. 받아쓴 텍스트만 다룹니다.</li>
+</ul>
+
+<h2>4. 처리 위탁 및 국외 이전</h2>
+<div class="scroll"><table>
+  <tr><th>받는 자</th><th>이전되는 항목</th><th>목적</th><th>국가</th><th>보유 기간</th></tr>
+  <tr><td>Supabase, Inc.</td><td>1번의 모든 항목</td><td>로그인, 데이터 저장, 서버 기능 실행</td><td>일본(도쿄 리전)</td><td>회원 탈퇴 시까지</td></tr>
+  <tr><td>Anthropic, PBC (Claude)</td><td>AI 기능에 보낸 텍스트</td><td>텍스트의 영어 변환 등 AI 처리</td><td>미국</td><td>Anthropic의 API 데이터 보존 정책에 따름</td></tr>
+  <tr><td>Apple Inc. / Google LLC</td><td>로그인 정보, (음성 인식 사용 시) 음성</td><td>로그인, 기기 음성 인식</td><td>미국</td><td>각 회사의 방침에 따름</td></tr>
+</table></div>
+<ul>
+  <li>이전 시점과 방법: 서비스를 이용할 때마다 암호화된 네트워크(HTTPS)로 전송됩니다.</li>
+  <li>AI(Claude)에는 텍스트만 보내며, 음성은 보내지 않습니다.</li>
+</ul>
+
+<h2>5. 보유 기간과 파기</h2>
+<ul>
+  <li>개인정보는 회원 탈퇴(계정 삭제) 시까지 보유합니다.</li>
+  <li><strong>앱 안에서 바로 계정을 삭제할 수 있습니다.</strong> 설정 → 계정 삭제를 두 번 확인하면 계정과 프로필, 동의 기록, AI 사용량 기록이 서버에서 즉시 삭제됩니다. Apple로 로그인한 경우 삭제할 때 Apple 계정을 다시 확인하고, 앱이 받은 Apple 로그인 권한도 함께 철회합니다.</li>
+  <li>삭제한 정보는 복구할 수 없습니다.</li>
+</ul>
+
+<h2>6. 이용자의 권리</h2>
+<p>이용자는 언제든지 자신의 개인정보 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 계정 삭제는 앱에서 직접 할 수 있고, 그 밖의 요청은 아래 연락처로 보내 주세요.</p>
+
+<h2>7. 안전성 확보 조치</h2>
+<ul>
+  <li>데이터베이스는 행 수준 보안(RLS)으로 각 이용자가 자신의 기록만 볼 수 있게 합니다.</li>
+  <li>AI 서비스 키는 앱에 넣지 않고 서버에만 둡니다.</li>
+  <li>모든 통신은 HTTPS로 암호화됩니다.</li>
+</ul>
+
+<h2>8. 동의와 방침의 변경</h2>
+<ul>
+  <li>앱을 처음 쓰기 전에 이 방침의 핵심 내용에 동의해야 합니다.</li>
+  <li>방침이 바뀌면 앱에서 다시 동의를 받습니다.</li>
+</ul>
+
+<h2>9. 개인정보 보호책임자 및 연락처</h2>
 <div class="box">
-  이 페이지는 TrueEnglish 앱의 개인정보 처리방침이 게시될 자리입니다.
-  앱 출시 전에 전체 내용이 게시됩니다.
+  책임자: Hephaestosian (앱 개발자)<br>
+  이메일: <a href="mailto:retyper@naver.com">retyper@naver.com</a>
 </div>
 </div>
 
 <div class="en">
 <h1>TrueEnglish Privacy Policy</h1>
-<p class="meta">In preparation</p>
+<p class="meta">Effective date: December 1, 2026 · Consent version: 1</p>
+
+<p>TrueEnglish (the "App") is a learning app that turns what you say in your native language into natural English. The App processes only the information the service needs, and <strong>does not store voice recordings.</strong></p>
+
+<h2>1. Information we process</h2>
+<div class="scroll"><table>
+  <tr><th>Category</th><th>Items</th><th>When</th></tr>
+  <tr><td>Account</td><td>Account identifier and email address provided by the sign-in provider (Apple/Google)</td><td>At sign-in</td></tr>
+  <tr><td>Profile</td><td>Name (only if Apple provides it at first sign-in), sign-up time</td><td>At sign-up</td></tr>
+  <tr><td>Consent records</td><td>Consent type, version and time</td><td>When you consent</td></tr>
+  <tr><td>AI usage</td><td>Number of AI calls per day</td><td>When you use AI features</td></tr>
+</table></div>
+<p><strong>Coming soon.</strong> When the English rewrite and expression review features are released, the <strong>text</strong> transcribed from what you say (each original sentence and its English rewrite) and the expressions taken from it will be stored. Voice will still not be stored, and we will update this policy and ask for your consent again before release.</p>
+
+<h2>2. Purposes</h2>
+<ul>
+  <li>Sign-in and keeping your account</li>
+  <li>Providing the AI feature that turns your text into English</li>
+  <li>Per-user and overall daily limits on AI calls (cost control and abuse prevention)</li>
+  <li>Proof of consent</li>
+</ul>
+
+<h2>3. Voice and speech recognition</h2>
+<ul>
+  <li>The App transcribes speech with your phone's built-in speech recognition (iOS: Apple, Android: Google). <strong>Depending on your phone's settings, this feature may send audio to Apple's or Google's speech recognition servers.</strong> That transfer is governed by each company's privacy policy.</li>
+  <li>The App does not store voice recordings or send them to the App's servers. It handles transcribed text only.</li>
+</ul>
+
+<h2>4. Processors and international transfers</h2>
+<div class="scroll"><table>
+  <tr><th>Recipient</th><th>Data</th><th>Purpose</th><th>Country</th><th>Retention</th></tr>
+  <tr><td>Supabase, Inc.</td><td>All items in section 1</td><td>Sign-in, data storage, server functions</td><td>Japan (Tokyo region)</td><td>Until account deletion</td></tr>
+  <tr><td>Anthropic, PBC (Claude)</td><td>Text sent to AI features</td><td>AI processing such as English rewriting</td><td>United States</td><td>Per Anthropic's API data retention policy</td></tr>
+  <tr><td>Apple Inc. / Google LLC</td><td>Sign-in data, and audio when speech recognition is used</td><td>Sign-in, on-device speech recognition</td><td>United States</td><td>Per each company's policy</td></tr>
+</table></div>
+<ul>
+  <li>When and how: sent over an encrypted network (HTTPS) each time you use the service.</li>
+  <li>Only text is sent to the AI (Claude); voice is never sent.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>Personal information is kept until you delete your account.</li>
+  <li><strong>You can delete your account inside the App.</strong> Settings → Delete account, confirmed twice, immediately deletes your account, profile, consent records and AI usage records from the server. If you signed in with Apple, the App asks you to re-confirm your Apple account and also revokes the Sign in with Apple authorization it received.</li>
+  <li>Deleted information cannot be recovered.</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>You may request access to, correction, deletion or suspension of processing of your personal information at any time. Account deletion is available in the App; send other requests to the contact below.</p>
+
+<h2>7. Security measures</h2>
+<ul>
+  <li>The database uses row-level security (RLS) so each user can see only their own records.</li>
+  <li>AI service keys are kept on the server only, never in the App.</li>
+  <li>All communication is encrypted with HTTPS.</li>
+</ul>
+
+<h2>8. Consent and changes</h2>
+<ul>
+  <li>You must agree to the key points of this policy before first using the App.</li>
+  <li>When the policy changes, the App asks for your consent again.</li>
+</ul>
+
+<h2>9. Privacy officer and contact</h2>
 <div class="box">
-  This page will hold the privacy policy of the TrueEnglish app.
-  The full text will be published before the app is released.
+  Officer: Hephaestosian (app developer)<br>
+  Email: <a href="mailto:retyper@naver.com">retyper@naver.com</a>
 </div>
 </div>
 
