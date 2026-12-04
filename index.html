@@ -177,11 +177,40 @@
                 <p class="text-gray-500" data-i18n="productDesc">Selected tools forged in our studio.</p>
             </div>
             <div class="text-[10px] font-mono text-gray-600 tracking-widest border border-white/5 px-3 py-1 rounded-full uppercase">
-                <span data-i18n="inventory">Inventory</span>: 05 Items
+                <span data-i18n="inventory">Inventory</span>: 07 Items
             </div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card p-10 rounded-[2.5rem] group">
+                <div class="w-16 h-16 mb-8 overflow-hidden rounded-2xl shadow-2xl border border-white/10">
+                    <img src="/assets/icons/gwangjang.png" alt="Gwangjang Icon" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <h3 class="text-2xl font-bold mb-1" data-i18n="gjTitle">Gwangjang</h3>
+                <p class="text-[10px] font-bold text-rose-400 mb-4 tracking-[0.2em] uppercase" data-i18n="gjSub">Where citizens deliberate</p>
+                <p class="text-gray-400 mb-10 h-12 text-sm leading-relaxed" data-i18n="gjDesc">A civic community for discussion, petitions, and structured deliberation on shared questions.</p>
+                <div class="flex items-center justify-between">
+                    <a href="https://gwangjang.gwangjang.workers.dev" class="text-sm font-bold border-b border-rose-500/30 pb-1 hover:border-rose-400 transition-all" data-i18n="viewProject">View Project</a>
+                    <div class="flex gap-2 text-[9px] font-bold">
+                        <a href="https://apps.apple.com/kr/app/id6814809997" class="border border-white/10 px-2 py-1 rounded bg-white/5 hover:border-rose-400">iOS</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.hephaestosian.community" class="border border-white/10 px-2 py-1 rounded bg-white/5 hover:border-rose-400">Android</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-10 rounded-[2.5rem] group">
+                <div class="w-16 h-16 mb-8 overflow-hidden rounded-2xl shadow-2xl border border-white/10">
+                    <img src="/assets/icons/englishingme.png" alt="EnglishingMe Icon" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <h3 class="text-2xl font-bold mb-1">EnglishingMe</h3>
+                <p class="text-[10px] font-bold text-teal-400 mb-4 tracking-[0.2em] uppercase" data-i18n="emSub">Your own words, in English</p>
+                <p class="text-gray-400 mb-10 h-12 text-sm leading-relaxed" data-i18n="emDesc">Say what you actually want to say in Korean, then learn it as your own natural English.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm font-bold text-gray-500" data-i18n="comingSoon">Coming soon</span>
+                    <span class="text-[9px] font-bold border border-teal-500/20 px-2 py-1 rounded bg-teal-500/5 text-teal-400 uppercase" data-i18n="inTest">Testing</span>
+                </div>
+            </div>
+
             <div class="glass-card p-10 rounded-[2.5rem] group">
                 <div class="w-16 h-16 mb-8 overflow-hidden rounded-2xl shadow-2xl border border-white/10">
                     <img src="/assets/icons/zenbell.png" alt="ZenBell Icon" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
@@ -295,7 +324,7 @@
                 <h5 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6" data-i18n="connect">Connect</h5>
                 <ul class="text-sm text-gray-500 space-y-4">
                     <li><a href="mailto:retyper92@gmail.com" class="hover:text-white transition" data-i18n="email">Email Inquiry</a></li>
-                    <li><a href="#" class="hover:text-white transition">Play Store</a></li>
+                    <li><a href="https://play.google.com/store/apps/developer?id=Retyper" class="hover:text-white transition">Play Store</a></li>
                 </ul>
             </div>
         </div>
@@ -317,6 +346,9 @@
                 philosophyText: 'Inspired by Hephaestus, we believe software should be more than code. It should be a <span class="text-white font-medium italic underline decoration-yellow-600/30 underline-offset-8">sturdy tool</span> that improves human life.',
                 productTitle: "Product Hub", productDesc: "Selected tools forged in our studio.",
                 inventory: "Inventory", viewProject: "View Project", exploreProject: "Explore Project", viewConcept: "View Concept",
+                gjTitle: "Gwangjang", gjSub: "Where citizens deliberate", gjDesc: "A civic community for discussion, petitions, and structured deliberation on shared questions.",
+                emSub: "Your own words, in English", emDesc: "Say what you actually want to say in Korean, then learn it as your own natural English.",
+                comingSoon: "Coming soon", inTest: "Testing",
                 zbSub: "Drift into sleep", zbDesc: "Authentic Korean temple bell resonance for deep restorative sleep and mindfulness.",
                 bsSub: "Decode your vitality", bsDesc: "Precision logging tool to monitor and understand your body's essential vital signals.",
                 ecSub: "Learning to name what you feel", ecDesc: "Children collect emotion cards, play six games, and keep a diary — learning the words for what they feel.",
@@ -344,6 +376,9 @@
                 philosophyText: '헤파이스토스에서 영감을 받아, 우리는 소프트웨어가 단순한 코드를 넘어 인간의 삶을 개선하는 <span class="text-white font-medium italic underline decoration-yellow-600/30 underline-offset-8">견고한 도구</span>가 되어야 한다고 믿습니다.',
                 productTitle: "제품 허브", productDesc: "스튜디오에서 제작된 엄선된 도구들입니다.",
                 inventory: "재고 현황", viewProject: "프로젝트 보기", exploreProject: "자세히 보기", viewConcept: "컨셉 보기",
+                gjTitle: "광장", gjSub: "시민이 함께 숙의하는 곳", gjDesc: "관심사가 같은 사람들이 모여 이야기하고, 숙의회의와 서명운동으로 생각을 모으는 커뮤니티입니다.",
+                emSub: "내가 하는 말 그대로, 영어로", emDesc: "하고 싶은 말을 한국어로 편하게 하면, 내 말투를 살린 자연스러운 영어로 배웁니다.",
+                comingSoon: "출시 준비 중", inTest: "테스트 중",
                 zbSub: "깊은 잠으로의 여정", zbDesc: "심신의 안정과 숙면을 위한 한국 전통 사찰 종소리의 울림을 전합니다.",
                 bsSub: "내 몸에 귀 기울이기", bsDesc: "신체의 핵심적인 통증 신호를 정밀하게 기록하고 모니터링하는 도구입니다.",
                 ecSub: "감정에 이름을 붙이는 연습", ecDesc: "아이가 감정 카드를 모으고 여섯 가지 놀이와 일기를 하며, 자기 마음을 부를 이름을 배웁니다.",
