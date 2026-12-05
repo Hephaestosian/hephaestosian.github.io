@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnglishingMe | Forged by Hephaestosian</title>
+    <meta name="description" content="Say what you want to say in Korean. EnglishingMe turns it into natural English that still sounds like you, then helps you practise it.">
+    <link rel="icon" type="image/png" href="/assets/icons/englishingme.png">
+    <link rel="apple-touch-icon" href="/assets/icons/englishingme.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #ffffff; word-break: keep-all; }
+        .glass { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08); }
+        .glow { box-shadow: 0 0 60px rgba(45,212,191,.14); }
+        #langBtn:hover { border-color: #2dd4bf; color: #2dd4bf; }
+    </style>
+</head>
+<body class="antialiased">
+    <nav class="p-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="/" class="text-sm font-bold tracking-tighter hover:text-gray-400 transition" data-i18n="backToStudio">← BACK TO STUDIO</a>
+            <div class="flex items-center gap-6">
+                <div class="hidden sm:block text-xs tracking-widest text-gray-500 uppercase font-mono">Product ID: EM-01</div>
+                <button onclick="toggleLang()" id="langBtn" class="text-[10px] font-bold border border-white/20 px-3 py-1 rounded-full uppercase font-mono tracking-widest transition">KO</button>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-6xl mx-auto px-6 py-12 md:py-20">
+        <div class="flex flex-col lg:flex-row items-center lg:items-start gap-12 lg:gap-20">
+            <div class="flex-1 space-y-8 text-center lg:text-left">
+                <img src="/assets/icons/englishingme.png" alt="EnglishingMe icon" class="w-24 h-24 rounded-[1.5rem] border border-white/10 mx-auto lg:mx-0">
+                <div class="inline-block px-4 py-1 text-[10px] font-bold tracking-[0.2em] uppercase border border-teal-500/30 text-teal-400 rounded-full" data-i18n="tag">In Testing</div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tight"><span data-i18n="pTitle">EnglishingMe</span><span class="block text-2xl md:text-3xl text-gray-500 mt-3 font-light" data-i18n="heroSub">Your own words, in English</span></h1>
+                <p class="text-lg text-gray-400 leading-relaxed max-w-xl mx-auto lg:mx-0" data-i18n="desc">Say what you want to say in Korean. EnglishingMe turns it into natural English that still sounds like you, then helps you practise it.</p>
+                <div class="space-y-4 pt-2 text-left">
+                    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-500" data-i18n="featuresTitle">What's Inside</h2>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 text-sm text-gray-400 leading-relaxed">
+                        <li><strong class="block text-gray-200" data-i18n="ft0">Speak freely</strong><span data-i18n="fd0">Answer a prompt in Korean and see your words as you talk.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft1">Natural or formal</strong><span data-i18n="fd1">Choose the English version that fits the situation.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft2">Listen and repeat</strong><span data-i18n="fd2">Hear each sentence, say it back, and see your score.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft3">My expressions</strong><span data-i18n="fd3">Phrases from your own sentences are saved for review.</span></li>
+                    </ul>
+                </div>
+                <div class="glass rounded-2xl p-5 text-left max-w-xl mx-auto lg:mx-0">
+                    <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-teal-400 mb-2" data-i18n="noteTitle">Voice recordings</p>
+                    <p class="text-sm text-gray-400 leading-relaxed" data-i18n="note">The app does not store voice recordings. It works with the transcribed text.</p>
+                </div>
+                <div class="pt-4 flex flex-col items-center lg:items-start gap-6">
+                    
+                    <p class="text-sm text-gray-500" data-i18n="status">In internal testing. Not yet available in stores.</p>
+                </div>
+            </div>
+            <div class="w-[280px] md:w-[320px] flex-shrink-0 glass glow rounded-[2rem] p-3"><img src="/assets/englishingme/03_rewrite.webp" alt="EnglishingMe app screen" width="720" height="1280" loading="eager" class="w-full h-auto rounded-2xl border border-white/10 block"></div>
+        </div>
+        <section class="mt-24">
+            <h2 class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-8" data-i18n="shotsTitle">Inside the App</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                <figure class="space-y-3"><img src="/assets/englishingme/01_topic.webp" alt="질문 고르기" width="720" height="1280" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s0">Pick a prompt</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/englishingme/02_dictation.webp" alt="한국어로 말하기" width="720" height="1280" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s1">Speak in Korean</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/englishingme/04_expressions.webp" alt="내 표현" width="720" height="1280" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s2">My expressions</figcaption></figure>
+            </div>
+        </section>
+    </main>
+    <footer class="py-16 border-t border-white/5 px-6 mt-16">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left"><div class="font-bold tracking-tighter mb-2 text-gray-400">HEPHAESTOSIAN</div><p class="text-[10px] text-gray-600 uppercase tracking-[0.3em]" data-i18n="footerTag">Precision Digital Craftsmanship</p></div>
+            <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-xs font-medium text-gray-500"><a href="/legal/privacy-trueenglish.html" class="hover:text-white transition" data-i18n="privacy">Privacy Policy</a></div>
+            <div class="text-[10px] text-gray-700 font-mono">© 2026 Hephaestosian.</div>
+        </div>
+    </footer>
+    <script>
+        const translations = {
+    "en": {
+        "backToStudio": "← BACK TO STUDIO",
+        "featuresTitle": "What's Inside",
+        "shotsTitle": "Inside the App",
+        "footerTag": "Precision Digital Craftsmanship",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "del": "Delete Account",
+        "support": "Support",
+        "web": "Open on the web",
+        "lang": "KO",
+        "pTitle": "EnglishingMe",
+        "tag": "In Testing",
+        "heroSub": "Your own words, in English",
+        "desc": "Say what you want to say in Korean. EnglishingMe turns it into natural English that still sounds like you, then helps you practise it.",
+        "noteTitle": "Voice recordings",
+        "note": "The app does not store voice recordings. It works with the transcribed text.",
+        "status": "In internal testing. Not yet available in stores.",
+        "ft0": "Speak freely",
+        "fd0": "Answer a prompt in Korean and see your words as you talk.",
+        "ft1": "Natural or formal",
+        "fd1": "Choose the English version that fits the situation.",
+        "ft2": "Listen and repeat",
+        "fd2": "Hear each sentence, say it back, and see your score.",
+        "ft3": "My expressions",
+        "fd3": "Phrases from your own sentences are saved for review.",
+        "s0": "Pick a prompt",
+        "s1": "Speak in Korean",
+        "s2": "My expressions"
+    },
+    "ko": {
+        "backToStudio": "← 스튜디오로 돌아가기",
+        "featuresTitle": "주요 기능",
+        "shotsTitle": "앱 속 화면",
+        "footerTag": "정교한 디지털 장인정신",
+        "privacy": "개인정보 처리방침",
+        "terms": "이용약관",
+        "del": "계정 삭제",
+        "support": "고객지원",
+        "web": "웹으로 열기",
+        "lang": "EN",
+        "pTitle": "EnglishingMe",
+        "tag": "테스트 중",
+        "heroSub": "내가 하는 말 그대로, 영어로",
+        "desc": "하고 싶은 말을 한국어로 하면 내 말투를 살린 자연스러운 영어로 바꾸고, 그 문장으로 연습합니다.",
+        "noteTitle": "음성 녹음",
+        "note": "앱은 음성 녹음을 저장하지 않고, 받아쓴 글만 다룹니다.",
+        "status": "내부 테스트 중입니다. 아직 스토어에 공개되지 않았습니다.",
+        "ft0": "편하게 말하기",
+        "fd0": "질문에 한국어로 답하면 말하는 동안 자막이 나옵니다.",
+        "ft1": "기본과 격식",
+        "fd1": "상황에 맞는 영어를 고릅니다.",
+        "ft2": "듣고 따라 하기",
+        "fd2": "문장을 듣고 따라 말한 뒤 점수를 봅니다.",
+        "ft3": "내 표현",
+        "fd3": "내 문장에서 나온 표현을 모아 복습합니다.",
+        "s0": "질문 고르기",
+        "s1": "한국어로 말하기",
+        "s2": "내 표현"
+    }
+};
+
+        // 2. [핵심] 페이지 로드 시 저장된 언어 불러오기
+// localStorage에 저장된 값이 없으면 'en'을 기본값으로 사용합니다.
+let currentLang = localStorage.getItem('preferredLang') || ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('ko') ? 'ko' : 'en');
+
+// 3. 언어를 화면에 적용하는 함수
+function applyLanguage(lang) {
+    const t = translations[lang];
+    if (!t) return;
+
+    // HTML 속성 및 버튼 텍스트 변경
+    document.documentElement.lang = lang;
+    const langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.innerText = t.lang;
+
+    // data-i18n 속성을 가진 모든 요소 변경
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.innerText = t[key];
+    });
+
+    // HTML 구조가 포함된 요소들 (ID 기반)
+    // 각 페이지에 해당 ID가 있을 때만 작동하도록 조건문 처리
+    const mainTitle = document.getElementById('main-title');
+    if (mainTitle && t.mainTitle) mainTitle.innerHTML = t.mainTitle;
+
+    const philText = document.getElementById('philosophy-text');
+    if (philText && t.philosophyText) philText.innerHTML = t.philosophyText;
+
+    const mainDesc = document.getElementById('main-desc');
+    if (mainDesc && t.mainDesc) mainDesc.innerHTML = t.mainDesc;
+}
+
+// 4. 버튼 클릭 시 언어 전환 및 저장
+function toggleLang() {
+    currentLang = currentLang === 'en' ? 'ko' : 'en';
+    
+    // 로컬 저장소에 언어 선택값 저장
+    localStorage.setItem('preferredLang', currentLang);
+    
+    // 화면에 즉시 적용
+    applyLanguage(currentLang);
+}
+
+// 5. 페이지가 켜질 때 실행
+document.addEventListener('DOMContentLoaded', () => {
+    applyLanguage(currentLang);
+});
+    </script>
+</body>
+</html>

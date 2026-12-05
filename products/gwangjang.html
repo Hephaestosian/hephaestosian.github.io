@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gwangjang | Forged by Hephaestosian</title>
+    <meta name="description" content="People who share an interest gather in a board, talk it through, and turn separate opinions into a shared one.">
+    <link rel="icon" type="image/png" href="/assets/icons/gwangjang.png">
+    <link rel="apple-touch-icon" href="/assets/icons/gwangjang.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #ffffff; word-break: keep-all; }
+        .glass { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08); }
+        .glow { box-shadow: 0 0 60px rgba(244,63,94,.14); }
+        #langBtn:hover { border-color: #fb7185; color: #fb7185; }
+    </style>
+</head>
+<body class="antialiased">
+    <nav class="p-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="/" class="text-sm font-bold tracking-tighter hover:text-gray-400 transition" data-i18n="backToStudio">← BACK TO STUDIO</a>
+            <div class="flex items-center gap-6">
+                <div class="hidden sm:block text-xs tracking-widest text-gray-500 uppercase font-mono">Product ID: GJ-01</div>
+                <button onclick="toggleLang()" id="langBtn" class="text-[10px] font-bold border border-white/20 px-3 py-1 rounded-full uppercase font-mono tracking-widest transition">KO</button>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-6xl mx-auto px-6 py-12 md:py-20">
+        <div class="flex flex-col lg:flex-row items-center lg:items-start gap-12 lg:gap-20">
+            <div class="flex-1 space-y-8 text-center lg:text-left">
+                <img src="/assets/icons/gwangjang.png" alt="Gwangjang icon" class="w-24 h-24 rounded-[1.5rem] border border-white/10 mx-auto lg:mx-0">
+                <div class="inline-block px-4 py-1 text-[10px] font-bold tracking-[0.2em] uppercase border border-rose-500/30 text-rose-400 rounded-full" data-i18n="tag">Civic Community</div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tight"><span data-i18n="pTitle">Gwangjang</span><span class="block text-2xl md:text-3xl text-gray-500 mt-3 font-light" data-i18n="heroSub">Where citizens deliberate</span></h1>
+                <p class="text-lg text-gray-400 leading-relaxed max-w-xl mx-auto lg:mx-0" data-i18n="desc">People who share an interest gather in a board, talk it through, and turn separate opinions into a shared one.</p>
+                <div class="space-y-4 pt-2 text-left">
+                    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-500" data-i18n="featuresTitle">What's Inside</h2>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 text-sm text-gray-400 leading-relaxed">
+                        <li><strong class="block text-gray-200" data-i18n="ft0">Boards</strong><span data-i18n="fd0">Find and follow boards by topic, or open your own.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft1">Deliberation</strong><span data-i18n="fd1">Take turns on one question, read the material, and score proposed compromises.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft2">Petitions</strong><span data-i18n="fd2">Open a petition inside a board and gather signatures.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft3">Joint statements</strong><span data-i18n="fd3">Collect opinions, choose a draft, and adopt one text together.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft4">Question of the day</strong><span data-i18n="fd4">Answer once a day and see how others chose.</span></li>
+                        <li><strong class="block text-gray-200" data-i18n="ft5">Constitution</strong><span data-i18n="fd5">Look up each article and the discussions connected to it.</span></li>
+                    </ul>
+                </div>
+                <div class="glass rounded-2xl p-5 text-left max-w-xl mx-auto lg:mx-0">
+                    <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-rose-400 mb-2" data-i18n="noteTitle">Community safety</p>
+                    <p class="text-sm text-gray-400 leading-relaxed" data-i18n="note">AI reviews posts. You can report posts and comments and block people.</p>
+                </div>
+                <div class="pt-4 flex flex-col items-center lg:items-start gap-6">
+                    <div class="flex flex-col sm:flex-row gap-4 w-full justify-center lg:justify-start">
+                        <a href="https://apps.apple.com/kr/app/id6814809997" class="bg-white text-black px-6 py-3 rounded-xl font-bold hover:bg-gray-200 transition flex items-center gap-3"><svg class="w-6 h-6" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 21.8-88.5 21.8-11.4 0-51.1-20.8-83.6-21.3-43.1-.7-82.8 24.1-104.7 62.1-43.9 75.7-11.3 187.8 30.6 248.4 20.5 29.7 45 62.3 76.5 61.2 30.2-1.1 41.5-19.1 77.7-19.1 36.3 0 46.7 19.1 78.2 18.5 32.3-.7 53.3-29.7 73.1-58.6 22.9-33 32.3-65 32.6-66.6-.8-.3-63.7-24.3-63.9-96.9zM285.1 75.6c16.2-19.6 27.2-46.9 24.2-74.1-23.3 1-51.5 15.5-68.2 35.2-15 17.5-28.1 45.3-24.5 71.7 25.8 2 52.3-13.2 68.5-32.8z"/></svg><span class="text-left"><span class="text-[10px] block leading-none">Download on the</span><span class="text-lg font-bold">App Store</span></span></a>
+                        <a href="https://play.google.com/store/apps/details?id=com.hephaestosian.community" class="border border-white/20 px-6 py-3 rounded-xl font-bold hover:bg-white/5 transition flex items-center gap-3"><svg class="w-6 h-6" viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg><span class="text-left"><span class="text-[10px] block leading-none">Get it on</span><span class="text-lg font-bold">Google Play</span></span></a>
+                    </div>
+                    <a href="https://gwangjang.gwangjang.workers.dev" class="text-sm font-bold border-b border-rose-500/40 pb-1" data-i18n="web">Open on the web</a>
+                    <p class="text-sm text-gray-500" data-i18n="status">Available on the App Store, Google Play, and the web.</p>
+                </div>
+            </div>
+            <div class="w-[280px] md:w-[320px] flex-shrink-0 glass glow rounded-[2rem] p-3"><img src="/assets/gwangjang/02_deliberation.webp" alt="Gwangjang app screen" width="598" height="1300" loading="eager" class="w-full h-auto rounded-2xl border border-white/10 block"></div>
+        </div>
+        <section class="mt-24">
+            <h2 class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-8" data-i18n="shotsTitle">Inside the App</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6">
+                <figure class="space-y-3"><img src="/assets/gwangjang/01_board.webp" alt="마당" width="598" height="1300" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s0">Boards</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/gwangjang/03_petition.webp" alt="서명운동" width="598" height="1300" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s1">Petitions</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/gwangjang/04_today.webp" alt="오늘의 질문" width="598" height="1300" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s2">Question of the day</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/gwangjang/05_constitution.webp" alt="헌법 조문" width="598" height="1300" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s3">Constitution</figcaption></figure>
+                <figure class="space-y-3"><img src="/assets/gwangjang/06_find.webp" alt="마당 찾기" width="598" height="1300" loading="lazy" class="w-full h-auto rounded-2xl border border-white/10 block"><figcaption class="text-xs text-gray-500" data-i18n="s4">Find a board</figcaption></figure>
+            </div>
+        </section>
+    </main>
+    <footer class="py-16 border-t border-white/5 px-6 mt-16">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left"><div class="font-bold tracking-tighter mb-2 text-gray-400">HEPHAESTOSIAN</div><p class="text-[10px] text-gray-600 uppercase tracking-[0.3em]" data-i18n="footerTag">Precision Digital Craftsmanship</p></div>
+            <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-xs font-medium text-gray-500"><a href="https://gwangjang.gwangjang.workers.dev/privacy" class="hover:text-white transition" data-i18n="privacy">Privacy Policy</a>
+                <a href="https://gwangjang.gwangjang.workers.dev/terms" class="hover:text-white transition" data-i18n="terms">Terms of Service</a>
+                <a href="https://gwangjang.gwangjang.workers.dev/account/delete" class="hover:text-white transition" data-i18n="del">Delete Account</a>
+                <a href="https://gwangjang.gwangjang.workers.dev/support" class="hover:text-white transition" data-i18n="support">Support</a></div>
+            <div class="text-[10px] text-gray-700 font-mono">© 2026 Hephaestosian.</div>
+        </div>
+    </footer>
+    <script>
+        const translations = {
+    "en": {
+        "backToStudio": "← BACK TO STUDIO",
+        "featuresTitle": "What's Inside",
+        "shotsTitle": "Inside the App",
+        "footerTag": "Precision Digital Craftsmanship",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "del": "Delete Account",
+        "support": "Support",
+        "web": "Open on the web",
+        "lang": "KO",
+        "pTitle": "Gwangjang",
+        "tag": "Civic Community",
+        "heroSub": "Where citizens deliberate",
+        "desc": "People who share an interest gather in a board, talk it through, and turn separate opinions into a shared one.",
+        "noteTitle": "Community safety",
+        "note": "AI reviews posts. You can report posts and comments and block people.",
+        "status": "Available on the App Store, Google Play, and the web.",
+        "ft0": "Boards",
+        "fd0": "Find and follow boards by topic, or open your own.",
+        "ft1": "Deliberation",
+        "fd1": "Take turns on one question, read the material, and score proposed compromises.",
+        "ft2": "Petitions",
+        "fd2": "Open a petition inside a board and gather signatures.",
+        "ft3": "Joint statements",
+        "fd3": "Collect opinions, choose a draft, and adopt one text together.",
+        "ft4": "Question of the day",
+        "fd4": "Answer once a day and see how others chose.",
+        "ft5": "Constitution",
+        "fd5": "Look up each article and the discussions connected to it.",
+        "s0": "Boards",
+        "s1": "Petitions",
+        "s2": "Question of the day",
+        "s3": "Constitution",
+        "s4": "Find a board"
+    },
+    "ko": {
+        "backToStudio": "← 스튜디오로 돌아가기",
+        "featuresTitle": "주요 기능",
+        "shotsTitle": "앱 속 화면",
+        "footerTag": "정교한 디지털 장인정신",
+        "privacy": "개인정보 처리방침",
+        "terms": "이용약관",
+        "del": "계정 삭제",
+        "support": "고객지원",
+        "web": "웹으로 열기",
+        "lang": "EN",
+        "pTitle": "광장",
+        "tag": "시민 커뮤니티",
+        "heroSub": "시민이 함께 숙의하는 곳",
+        "desc": "관심사가 같은 사람들이 마당에 모여 이야기하고, 서로 다른 의견을 하나의 뜻으로 모읍니다.",
+        "noteTitle": "함께 지키는 원칙",
+        "note": "올라온 글은 AI가 살펴봅니다. 불편한 글과 댓글은 신고하고, 원하지 않는 사람은 차단할 수 있습니다.",
+        "status": "App Store, Google Play, 웹에서 이용할 수 있습니다.",
+        "ft0": "마당",
+        "fd0": "주제별 마당을 찾아 구독하거나 직접 엽니다.",
+        "ft1": "숙의회의",
+        "fd1": "한 의제를 두고 차례대로 말하고, 조율안에 점수를 매깁니다.",
+        "ft2": "서명운동",
+        "fd2": "마당에서 서명운동을 열고 뜻을 모읍니다.",
+        "ft3": "공동의견문",
+        "fd3": "의견을 모아 초안을 고르고 하나의 글로 채택합니다.",
+        "ft4": "오늘의 질문",
+        "fd4": "하루 한 번 답하고 다른 사람들의 생각을 봅니다.",
+        "ft5": "헌법 조문",
+        "fd5": "조문을 찾아 읽고 이어진 글을 봅니다.",
+        "s0": "마당",
+        "s1": "서명운동",
+        "s2": "오늘의 질문",
+        "s3": "헌법 조문",
+        "s4": "마당 찾기"
+    }
+};
+
+        // 2. [핵심] 페이지 로드 시 저장된 언어 불러오기
+// localStorage에 저장된 값이 없으면 'en'을 기본값으로 사용합니다.
+let currentLang = localStorage.getItem('preferredLang') || ((navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('ko') ? 'ko' : 'en');
+
+// 3. 언어를 화면에 적용하는 함수
+function applyLanguage(lang) {
+    const t = translations[lang];
+    if (!t) return;
+
+    // HTML 속성 및 버튼 텍스트 변경
+    document.documentElement.lang = lang;
+    const langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.innerText = t.lang;
+
+    // data-i18n 속성을 가진 모든 요소 변경
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.innerText = t[key];
+    });
+
+    // HTML 구조가 포함된 요소들 (ID 기반)
+    // 각 페이지에 해당 ID가 있을 때만 작동하도록 조건문 처리
+    const mainTitle = document.getElementById('main-title');
+    if (mainTitle && t.mainTitle) mainTitle.innerHTML = t.mainTitle;
+
+    const philText = document.getElementById('philosophy-text');
+    if (philText && t.philosophyText) philText.innerHTML = t.philosophyText;
+
+    const mainDesc = document.getElementById('main-desc');
+    if (mainDesc && t.mainDesc) mainDesc.innerHTML = t.mainDesc;
+}
+
+// 4. 버튼 클릭 시 언어 전환 및 저장
+function toggleLang() {
+    currentLang = currentLang === 'en' ? 'ko' : 'en';
+    
+    // 로컬 저장소에 언어 선택값 저장
+    localStorage.setItem('preferredLang', currentLang);
+    
+    // 화면에 즉시 적용
+    applyLanguage(currentLang);
+}
+
+// 5. 페이지가 켜질 때 실행
+document.addEventListener('DOMContentLoaded', () => {
+    applyLanguage(currentLang);
+});
+    </script>
+</body>
+</html>
